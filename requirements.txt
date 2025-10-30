@@ -1,0 +1,15 @@
+setuptools
+wheel
+pip
+
+Flask
+gunicorn
+python-dotenv
+requests
+google-generativeai
+PyPDF2
+python-docx
+python-pptx
+numpy
+scikit-learn
+scipy
